@@ -1,0 +1,19 @@
+{
+ "packs": [
+  "words-start.json",
+  "phrases-start.json",
+  "words-verbs-1.json",
+  "words-adjectives-1.json",
+  "words-food-1.json",
+  "words-time-numbers-1.json",
+  "words-animals-1.json",
+  "words-body-health-1.json",
+  "words-clothing-1.json",
+  "words-home-1.json",
+  "phrases-polite-1.json",
+  "words-transport-1.json",
+  "words-city-1.json",
+  "words-work-1.json",
+  "words-feelings-1.json"
+ ]
+}
