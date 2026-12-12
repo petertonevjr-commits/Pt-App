@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1f4e9c">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Aprender português</title>
+<style>
+:root{--bg:#f6f7fb;--ink:#12203d;--mut:#5b6784;--blue:#1f4e9c;--card:#fff;--line:#dde2ee;--gold:#e9b949;--ok:#2a8f5b;--no:#c0392b;--sa-b:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1730;--ink:#e8ecf7;--mut:#9aa6c4;--blue:#7ea6f0;--card:#16224a;--line:#26356b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(72px + var(--sa-b))}
+h1,h2,.pt{font-family:"Iowan Old Style",Palatino,Georgia,serif}
+header{background:radial-gradient(circle,#ffffff2a 0 5px,transparent 6px) 0 0/30px 30px,radial-gradient(circle,#e9b94955 0 3px,transparent 4px) 15px 15px/30px 30px,#1f4e9c;color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px}
+header h1{margin:0;font-size:1.7rem;letter-spacing:.2px}
+header p{margin:2px 0 10px;opacity:.9;font-size:.9rem}
+.set{display:flex;gap:8px;flex-wrap:wrap}
+select,input,button{font:inherit;color:inherit}
+.set select{background:#ffffff22;color:#fff;border:1px solid #ffffff66;border-radius:8px;padding:6px 8px;min-height:40px}
+.set option{color:#000}
+main{max-width:860px;margin:0 auto;padding:14px 14px 24px}
+h2{margin:6px 0 10px;font-size:1.4rem}
+.note{color:var(--mut);font-size:.85rem;margin:0 0 12px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:var(--sa-b);z-index:5}
+nav button{flex:1;border:0;background:none;min-height:64px;font-size:.78rem;color:var(--mut);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+nav button span{font-size:1.4rem}
+nav button.on{color:var(--blue);font-weight:700;box-shadow:inset 0 3px 0 var(--gold)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}
+.chips button{white-space:nowrap;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:8px 14px;min-height:40px}
+.chips button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+input[type=search],input[type=url],input[type=text],.f select{width:100%;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;min-height:44px;margin-bottom:10px}
+.grid{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.pt{font-size:1.25rem;font-weight:700}
+.ipa{color:var(--blue);font-size:.92rem}
+.bg{color:var(--mut)}
+.a{flex:none;width:48px;height:48px;border-radius:50%;border:2px solid var(--blue);background:none;font-size:1.2rem}
+.a:active{background:var(--gold)}
+.btn{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:46px}
+.btn.o{background:none;color:var(--blue);border:1px solid var(--blue)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{padding:14px;cursor:pointer;display:flex;gap:10px;align-items:center;min-height:52px}
+.lv{background:var(--gold);color:#12203d;border-radius:6px;padding:1px 8px;font-weight:700;font-size:.85rem}
+.in{padding:0 14px 14px}
+.in ul{padding-left:20px;margin:6px 0}
+.dl{display:flex;justify-content:space-between;gap:8px;align-items:center;border-top:1px solid var(--line);padding:8px 0}
+.dl .a{width:40px;height:40px}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.opts button{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 14px;min-height:44px}
+.opts .ok{background:var(--ok);color:#fff}.opts .no{background:var(--no);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 16px;text-align:center;border-top:5px solid var(--gold)}
+.card .pt{font-size:2rem}
+.row{display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.vid{aspect-ratio:16/9;width:100%;border:0;border-radius:10px;background:#000}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:10px}
+.vc h3{margin:6px 0;font-size:1rem}
+a{color:var(--blue)}
+.f{display:grid;gap:0 8px;grid-template-columns:1fr 1fr}.f input[type=url],.f input[type=text]{grid-column:1/-1}
+@media(min-width:900px){body{padding:0 0 0 190px}nav{top:0;right:auto;bottom:0;width:190px;flex-direction:column;border-top:0;border-right:1px solid var(--line);padding-top:30px;justify-content:flex-start}nav button{flex:none;flex-direction:row;justify-content:flex-start;padding:0 20px;gap:12px;font-size:1rem}nav button.on{box-shadow:inset 4px 0 0 var(--gold)}}
+#sb{margin-top:10px;display:flex;gap:10px;align-items:center}#sb .btn{background:var(--gold);color:#12203d;font-weight:700}#tm{font-variant-numeric:tabular-nums}
+.sec{margin-top:22px;border-bottom:3px solid var(--gold);padding-bottom:4px}
+.opts .big{width:100%;text-align:left}.msg{padding:10px;border-radius:10px;margin:10px 0}.msg.ok{background:#2a8f5b33}.msg.no{background:#c0392b33}
+table{width:100%;border-collapse:collapse;font-size:.92rem}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.dv{font-size:1.3rem;text-align:center}
+.rg{font:600 .72rem system-ui,sans-serif;border:1px solid var(--blue);color:var(--blue);border-radius:6px;padding:1px 6px;margin-left:8px;vertical-align:middle;white-space:nowrap}.rg.f{background:var(--gold);border-color:var(--gold);color:#12203d}
+#toast{display:none;position:fixed;left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));background:#12203d;color:#fff;border:1px solid var(--gold);border-radius:10px;padding:10px 12px;z-index:9;font-size:.9rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Aprender português</h1>
+  <p>Думи, изрази, уроци и видео</p>
+  <div class="set">
+    <select id="v" aria-label="Вариант на езика"><option value="pt-PT">Португалия (pt-PT)</option><option value="pt-BR">Бразилия (pt-BR)</option></select>
+    <select id="r" aria-label="Скорост на гласа"><option value="0.7">Бавно</option><option value="0.9">Нормално</option><option value="1.05">Бързо</option></select>
+    <select id="a" aria-label="Източник на аудио"><option value="g">Аудио: автоматично</option><option value="b">Аудио: браузър</option></select>
+  </div>
+  <div id="sb"></div>
+</header>
+<main id="m"></main>
+<nav id="n"></nav>
+
+<script src="app.js"></script>
+<script src="features.js"></script>
+</body>
+</html>
